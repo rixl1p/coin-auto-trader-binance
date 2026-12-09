@@ -1,0 +1,10 @@
+# Allow-list: only code and docs are versioned. Secrets (.env), live state (*.json, *.txt, trades.csv,
+# engine_config/), research data (history_cache/) and the separate tgquant project never enter git.
+/*
+!/*.py
+!/*.md
+!/.env.example
+!/.gitignore
+!/ops/
+!/ml_short_model.json
+__pycache__/
